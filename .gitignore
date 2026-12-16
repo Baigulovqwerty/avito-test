@@ -1,0 +1,12 @@
+# Publish only the source files, never chats, model weights or local reports.
+*
+!/.gitignore
+!/README.md
+!/REPORT.md
+!/requirements.txt
+!/baseline.py
+!/decision.py
+!/hard_cases.py
+!/finetune_hard.py
+!/run.py
+!/test_decision.py
